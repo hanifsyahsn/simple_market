@@ -1,0 +1,2 @@
+ALTER TABLE settlements
+DROP CONSTRAINT settlements_merchant_date_unique;

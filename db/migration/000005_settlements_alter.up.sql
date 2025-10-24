@@ -1,0 +1,3 @@
+ALTER TABLE settlements
+DROP CONSTRAINT settlements_merchant_id_key,
+DROP CONSTRAINT settlements_date_key;
