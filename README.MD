@@ -4,6 +4,7 @@ Docker Compose
 - make migrate_up: to migrate the schemas
 - make generate: generate sqlc
 - make mock: generate mock for testing
+- make run: to run the service
 
 Endpoints
 - Create order 
